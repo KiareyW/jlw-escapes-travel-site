@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale1.0">
+<title> JLW Escapes and Travels </title>
+<meta name="description" content="Independent travel agent helping you travel smarter.">
+<link rel="canonical" href="https://jlwescapes.com/">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="JLW Escapes">
+<meta property="og:description" content="Stress-free, personal travel planning.">
+<meta property="og:url" content="https://jlwescapes.com/">
+<meta property="og:image" content="https://jlwescapes.com/images/og-hero.jpg">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="JLW Escapes">
+<meta name="twitter:description" content="Stress-free, personal travel planning.">
+<meta name="twitter:image" content="https://jlwescapes.com/images/og-hero.jpg">
+
+<link rel="stylesheet" href="styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+<header class="site-header">
+  <div class="header-inner container">
+    <a class="brand" href="#home">JLW Escapes and Travels</a>
+    
+    <button class="nav-toggle"
+            aria-expanded="false"
+            aria-controls="primary-nav"
+            aria-label="Menu">☰</button>
+    
+    
+    <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#destinations">Destinations</a></li>
+      <li><a href="#contact">Contact</a></li>
+     </ul>
+    </nav>
+   </div>
+  </header>
+  
+  <main>
+  
+    <section id="home" class="hero">
+      <div class="hero__inner">
+        <h2> Welcome to JLW Escapes and Travels</h2>
+        <p> Get ready to clock out and check in to your dream vacation.</p>
+        <div class="hero__actions">
+           <a href="#services" class="btn btn--primary">Start Your Plan</a>
+           <a href="#destinations" class="btn btn--ghost">Browse Destinations</a>
+         </div>
+       </div>
+    </section>
+
+    <div class="wave-sep" aria-hidden="true">
+      <svg viewBox="0 0 1440 90" preserveAspectRatio="none">
+        <path d="MO,30 C240 90 480,0 720, 30 C960,60 1200,90 1440,30 L1440,90 L0,90 Z" fill="#ffffff"/>
+      </svg>
+    </div>
+      
+    <section id="services">
+       <div class="section-head reveal">
+        <h2>Our Services</h2>
+        <p>Helping you plan every detail of your trip - your way.</p>
+       </div>
+       
+       <div class="service-grid">
+       <article class ="service-card">
+          <h3>Custom Travel Planning</h3>
+          <p>Personalized itineraries built around your interests, schedule, and budget.</p>
+       </article>
+       
+       <article class="service-card">
+          <h3>Flight & Hotel Booking</h3>
+          <p> We handle the details - so you can focus on packing. </p>
+       </article>
+       
+       <article class="service-card">
+          <h3>Cruise Planning</h3>
+          <p>Set sail with confidence - we'll help you choose the best cruise line,
+          route, and cabin for your budget and style.
+          </p>
+       </article>
+       
+       <article class="service-card">
+           <h3>Group Travel</h3>
+           <p>Planning a trip for friends, family, or a special occasion?
+            We'll handle the flights, lodging, and logistics so your whole group can enjoy the journey. </p>
+          </article>
+         </div>
+     </section>
+     
+     <section id="destinations">
+       <div class="section-head reveal">
+         <h2>Featured Destinations</h2>
+         <p>Here are just a few popular spots our clients love. We can help plan trips anywhere in the world.</p>
+        </div>
+         
+         <div class ="dest-grid">
+           <article class="dest-card">
+             <div class="dest-media">
+               <img src="images/dest-caribbean.jpeg" alt="Caribbean island">
+             </div>
+             <div class="dest-info">
+               <h3>Caribbean Islands</h3>
+               <p>Relax on turquoise waters and white-sand beaches.</p>
+             </div>
+           </article>
+           
+           <article class="dest-card">
+             <div class="dest-media">
+               <img src="images/dest-florida.jpeg" alt="Aerial view of Florida beach">
+             </div>
+             <div class="dest-info">
+               <h3>Florida</h3>
+               <p>Family-friendly resorts and theme parks for unforgettable fun.</p>
+             </div>
+           </article>
+           
+           <article class="dest-card">
+             <div class="dest-media">
+               <img src="images/dest-vegas.jpeg" alt="Las Vegas Strip at night">
+             </div>
+             <div class="dest-info">
+               <h3>Las Vegas</h3>
+               <p>Bright lights, world-class shows, and nightlife that never sleeps.</p>
+             </div>
+            </article>
+          </div>
+          
+          <div class="dest-cta">
+            <a href="#contact" class="btn btn--primary">Plan Your Getaway</a>
+          </div>  
+     </section>
+     
+     <section id="contact">
+       <div class="contact-wrap">
+
+        <div class="contact-left">
+          <div class="contact-intro">
+            <h2>Contact Us</h2>
+            <p>Tell us about your ideal vacation and we'll make it happen!</p>
+       </div>
+      
+
+    <form class="contact-form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="contact">
+        <p class="hidden"><label>Don't fill this out: <input name="bot-field"></label></p>
+        
+      <div class="form-row">
+         <label>
+           Full name
+          <input name="name" type="text" placeholder="Your name" required>
+        </label>
+      </div>
+
+      <div class="form-row">
+        <label>
+          Email
+        <input name="email" type="email" placeholder="you@example.com" required>
+         </label>
+      </div>   
+         
+      <div class="form-row form-row--full"> 
+        <label>
+          Destination (optional)
+          <input name="destination" type="text" placeholder="Caribbean, Florida, Vegas...">
+         </label>
+        </div> 
+         
+      <div class="form-row form-row--full">
+        <label>
+          Message
+          <textarea name="message" rows="5" placeholder="What kind of trip are you planning?" required></textarea>
+         </label>
+        </div> 
+      
+      <div class="form-row form-row--full"> 
+        <button class="btn btn--primary" type="submit">Send Message</button>
+      </div>  
+    </form>
+  </div>
+      
+       <aside class="contact-info">
+         <h3>Talk to a real person</h3>
+         <p><strong>Owner:</strong> Ronald Wilkes</p>
+         <p><strong>Phone:</strong> <a href="tel:+19807819113">(980) 781-9113</a><br>
+         <strong>Toll-Free</strong> <a href="tel:+8335514550">(833) 551-4550</a><br>
+         <strong>Email:</strong> <a href = "mailto:jlwescapesandtravels@gmail.com">jlwescapesandtravels@gmail.com</a></p>
+         <p><strong>Based in:</strong> Kannapolis, NC &bull; Serving clients nationwide</p>
+         
+         <h4>How it works</h4>
+         <ol class="steps">
+            <li>Shared your dates & budget.</li>
+            <li>We plan options with perks</li>
+            <li>You approve-we book it.</li>
+         </ol>
+         
+         <p class="badge"> Typical reply: under 24 hours</p>
+
+         <p class="about">
+          "Whether it's a quick weekend getaway or your dream vacation, we'll help you plan
+          it start to finish - stress-free and personalized every time."
+         </p>
+        
+       </aside>
+
+       </div>
+     </section>
+   </main>
+     
+   <footer class="site-footer">
+     <p>© 2025 JLW Escapes and Travels. All rights reserved.</p>
+   </footer>
+<script src="script.js"></script>
+</body> 
+</html>   
