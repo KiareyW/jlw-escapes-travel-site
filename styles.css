@@ -1,6 +1,6 @@
 body{
   margin: 0;
-  padding 0;
+  padding: 0;
   font-family: 'Montserrat', sans-serif;
 }
 
@@ -39,7 +39,7 @@ header a,
 
   header a:hover,
   header a:focus {
-	color: #0bd1c8 !important
+	color: #0bd1c8 !important;
 	outline: none;
   }
 
@@ -171,8 +171,8 @@ nav a:hover {
 
 .hero {
   background-image:
-  	linear-gradient(to bottom, rgba(11,31,58,0.55), rgba(11,31,58,0.15)),
-  	url("images/hero-cruise.jpeg");
+  	linear-gradient(to bottom, rgba(11,31,58,0.25), rgba(11,31,58,0.05)),
+  	url("images/hero-cruise.jpg");
   background-size: cover;
   background-position: center;
   color: #ffffff;
@@ -213,7 +213,10 @@ nav a:hover {
   	opacity: 0.95;
   }
   
-  .hero__actions { display: flex; gap: 12px; flex-wrap: wrap: wrap; }
+  .hero__actions { 
+	display: flex; 
+	gap: 12px; 
+	flex-wrap: wrap; }
   
   .btn {
   	display: inline-block;
@@ -227,7 +230,7 @@ nav a:hover {
   .btn.btn--primary {
   	background: #09b1a9;
   	color: #041017;
-  	box-shadow: 0 10px 22px rbga(9,177,169,0.25);
+  	box-shadow: 0 10px 22px rgba(9,177,169,0.25);
   }
   .btn.btn--primary:hover {transform: translateY(-2PX);}
   
@@ -289,7 +292,7 @@ nav a:hover {
   
   .service-card:hover {
   	transform: translateY(-3px);
-	border-color: rgba(9,177,169,.35));
+	border-color: rgba(9,177,169,.35);
   	box-shadow: 0 12px 28px rgba(0,0,0,.08), 0 0 25px rgba(9,177,169,.35);
   }
   
@@ -331,7 +334,7 @@ nav a:hover {
 	inset: 0;
 	border-radius: 16px;
 	pointer-events: none;
-	background: linear-gradient(135deg, rbga(11,209,200,.15), rbga(9,177,169,.35));
+	background: linear-gradient(135deg, rgba(11,209,200,.15), rgba(9,177,169,.35));
 	opacity: 0;
 	transition: opacity .25s ease;
   }
@@ -443,7 +446,7 @@ nav a:hover {
   }
 
   .contact-form .btn { padding: 12px 18px; }
-  @media (max-width: 799){
+  @media (max-width: 799px){
 	.contact-form .btn { width: 100%;}
   }
 
